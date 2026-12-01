@@ -1,0 +1,15 @@
+.card {
+    color: var(--text-secondary-color);
+    background-color: black;
+    width: 312px;
+    height: 288px;
+    box-sizing: border-box;
+    padding: 24px 16px;
+}
+
+.card header {
+    display: block;
+    background-color: transparent;
+
+    position: static;
+}
