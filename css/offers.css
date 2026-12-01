@@ -34,6 +34,30 @@
     display: inline-block;
 }
 
+.card.japao {
+    background: url(../img/Japao-mobile.png) no-repeat center;
+    background-size: cover;
+    background-position: center;
+}
+
+.card.san-andreas {
+    background: url(../img/SanAndreas-mobile.png) no-repeat center;
+    background-size: cover;
+    background-position: center;
+}
+
+.card.paraiba {
+    background: url(../img/Paraiba-mobile.png) no-repeat center;
+    background-size: cover;
+    background-position: center;
+}
+
+.card.manaus {
+    background: url(../img/Manaus-mobile.png) no-repeat center;
+    background-size: cover;
+    background-position: center;
+}
+
 @media screen and (min-width: 1024px) {
     .card {
         width: 588px;
@@ -41,14 +65,171 @@
     }
 
     .card header h3 {
-        font-size: 40px;
-        font-weight: var(--title-weight);
-        margin: 8px 0 0;
+        font-size: 48px;
+
     }
 
     .card header span {
-        font-size: 32px;
-        margin-top: 24px;
-        display: inline-block;
+        font-size: 40px;
+    }
+}
+
+.card san-andreas {
+    color: var(--text-secondary-color);
+    background-color: black;
+    width: 312px;
+    height: 288px;
+    box-sizing: border-box;
+    padding: 24px 16px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.card san-andreas header {
+    display: block;
+    background-color: transparent;
+    position: static;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.card san-andreas header p {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+}
+
+.card san-andreas header h3 {
+    font-size: 40px;
+    font-weight: var(--title-weight);
+    margin: 8px 0 0;
+}
+
+.card san-andreas header span {
+    font-size: 32px;
+    margin-top: 24px;
+    display: inline-block;
+}
+
+@media screen and (min-width: 1024px) {
+    .card san-andreas {
+        width: 588px;
+        height: 308px;
+    }
+
+    .card san-andreas header h3 {
+        font-size: 48px;
+
+    }
+
+    .card san-andreas header span {
+        font-size: 40px;
+
+    }
+}
+
+
+.card paraiba {
+    color: var(--text-secondary-color);
+    background-color: black;
+    width: 312px;
+    height: 288px;
+    box-sizing: border-box;
+    padding: 24px 16px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.card paraiba header {
+    display: block;
+    background-color: transparent;
+    position: static;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.card paraiba header p {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+}
+
+.card paraiba header h3 {
+    font-size: 40px;
+    font-weight: var(--title-weight);
+    margin: 8px 0 0;
+}
+
+.card paraiba header span {
+    font-size: 32px;
+    margin-top: 24px;
+    display: inline-block;
+}
+
+@media screen and (min-width: 1024px) {
+    .card paraiba {
+        width: 588px;
+        height: 308px;
+    }
+
+    .card paraiba header h3 {
+        font-size: 48px;
+
+    }
+
+    .card paraiba header span {
+        font-size: 40px;
+
+    }
+}
+
+.card paraiba {
+    color: var(--text-secondary-color);
+    background-color: black;
+    width: 312px;
+    height: 288px;
+    box-sizing: border-box;
+    padding: 24px 16px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.card paraiba header {
+    display: block;
+    background-color: transparent;
+    position: static;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.card paraiba header p {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+}
+
+.card paraiba header h3 {
+    font-size: 40px;
+    font-weight: var(--title-weight);
+    margin: 8px 0 0;
+}
+
+.card paraiba header span {
+    font-size: 32px;
+    margin-top: 24px;
+    display: inline-block;
+}
+
+@media screen and (min-width: 1024px) {
+    .card paraiba {
+        width: 588px;
+        height: 308px;
+    }
+
+    .card paraiba header h3 {
+        font-size: 48px;
+
+    }
+
+    .card paraiba header span {
+        font-size: 40px;
+
     }
 }
