@@ -1,3 +1,8 @@
+.offers-cards {
+    display: flex;
+    flex-direction: column;
+}
+
 .card {
     color: var(--text-secondary-color);
     background-color: black;
@@ -56,6 +61,13 @@
     background: url(../img/Manaus-mobile.png) no-repeat center;
     background-size: cover;
     background-position: center;
+}
+
+@media screen and (min-width: 768px) {
+    .offers-cards {
+        display: flex;
+        flex-direction: column;
+    }
 }
 
 @media screen and (min-width: 1024px) {
