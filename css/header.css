@@ -10,8 +10,16 @@ header {
 
 .logo {
   display: inline-block;
+  align-items: center;
   width: 68px;
   height: 64px;
+}
+
+.logo img {
+  min-width: 100%;
+  min-height: 100%;
+  height: auto;
+
 }
 
 .logo-mobile {
@@ -73,43 +81,45 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 32px;
     padding: 0;
+    margin: 0;
   }
 
   .navigation-menu ul li {
     margin: 0;
   }
+}
 
 
-  @media screen and (min-width: 1024px) {
+@media screen and (min-width: 1024px) {
 
-    header {
-      padding: 38px 25px;
-    }
-
-    .logo {
-      width: 260px;
-      height: 64px;
-    }
-
-    .logo-desktop {
-      display: block;
-    }
-
-    .logo-mobile {
-      display: none;
-    }
-
-    .navigation-menu a:hover {
-      color: var(--primary-color);
-    }
+  header {
+    padding: 28px 64px;
   }
 
-  @media screen and (min-width: 1920px) {
-
-    header {
-      padding: 38px 160px;
-    }
-
+  .logo {
+    width: 260px;
+    height: 64px;
   }
+
+  .logo-desktop {
+    display: block;
+  }
+
+  .logo-mobile {
+    display: none;
+  }
+
+  .navigation-menu a:hover {
+    color: var(--primary-color);
+  }
+}
+
+@media screen and (min-width: 1920px) {
+
+  header {
+    padding: 38px 160px;
+  }
+
 }
