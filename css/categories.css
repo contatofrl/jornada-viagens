@@ -40,7 +40,7 @@
 
 @media screen and (min-width: 768px) {
     .categories .section-title {
-        width: 312px;
+        width: 100%;
         margin: 0 auto;
     }
 
@@ -48,5 +48,24 @@
         flex-direction: row;
         justify-content: center;
         gap: 32px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .categories-cards .card {
+        width: 430px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .categories-cards .card {
+        width: 280px;
+
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .categories .section-title {
+        width: 280px;
     }
 }

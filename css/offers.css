@@ -1,9 +1,11 @@
 .offers-cards {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 24px;
 }
 
-.offers-cards.card {
+.offers-cards .card {
     color: var(--text-secondary-color);
     background-color: black;
     width: 312px;
@@ -14,7 +16,7 @@
     text-align: center;
 }
 
-.offers-cards.card header {
+.offers-cards .card header {
     display: block;
     background-color: transparent;
     position: static;
@@ -22,42 +24,42 @@
     margin-bottom: 24px;
 }
 
-.offers-cards.card header p {
+.offers-cards .card header p {
     font-size: 20px;
     font-weight: var(--text-weight);
 }
 
-.offers-cards.card header h3 {
+.offers-cards .card header h3 {
     font-size: 40px;
     font-weight: var(--title-weight);
     margin: 8px 0 0;
 }
 
-.offers-cards.card header span {
+.offers-cards .card header span {
     font-size: 32px;
     margin-top: 24px;
     display: inline-block;
 }
 
-.offers-cards.card japao {
+.offers-cards .card.japao {
     background: url(../img/Japao-mobile.png) no-repeat center;
     background-size: cover;
     background-position: center;
 }
 
-.offers-cards.card san-andreas {
+.offers-cards .card.san-andreas {
     background: url(../img/SanAndreas-mobile.png) no-repeat center;
     background-size: cover;
     background-position: center;
 }
 
-.offers-cards.card paraiba {
+.offers-cards .card.paraiba {
     background: url(../img/Paraiba-mobile.png) no-repeat center;
     background-size: cover;
     background-position: center;
 }
 
-.offers-cards.card manaus {
+.offers-cards .card.manaus {
     background: url(../img/Manaus-mobile.png) no-repeat center;
     background-size: cover;
     background-position: center;
@@ -67,21 +69,23 @@
     .offers-cards {
         display: flex;
         flex-direction: column;
+        width: 788px;
+        margin: 0 auto;
     }
 }
 
 @media screen and (min-width: 1024px) {
-    .offers-cards.card {
-        width: 588px;
+    .offers-cards .card {
+        width: 788px;
         height: 308px;
     }
 
-    .card header h3 {
+    .offers-cards .card header h3 {
         font-size: 48px;
 
     }
 
-    .offers-cards.card header span {
+    .offers-cards .card header span {
         font-size: 40px;
     }
 }
