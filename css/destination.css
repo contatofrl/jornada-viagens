@@ -1,0 +1,67 @@
+.destinations .item .img-item {
+    width: 100%;
+    height: 320px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 24px;
+}
+
+.destinations .item .img-item.tokyo {
+    background-image: url("../img/Tokyo-mobile.jpg");
+}
+
+.destinations .item .img-item.osaka {
+    background-image: url("../img/Osaka-mobile.jpg");
+}
+
+.destinations .item header {
+    display: block;
+    background-color: transparent;
+    position: static;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+@media screen and (min-width: 768px) {
+    .destinations .item .img-item {
+        height: 452px;
+    }
+
+    .destinations .item .img-item.tokyo {
+        background-image: url("../img/Tokyo-tablet.jpg");
+    }
+
+    .destinations .item .img-item.osaka {
+        background-image: url("../img/Osaka-tablet.jpg");
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .destinations .item .img-item {
+        height: 452px;
+    }
+
+    .destinations .item .img-item.tokyo {
+        background-image: url("../img/Tokyo-desktop.jpg");
+    }
+
+    .destinations .item .img-item.osaka {
+        background-image: url("../img/Osaka-desktop.jpg");
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .destinations .item .img-item {
+        height: 452px;
+    }
+
+    .destinations .item .img-item.tokyo {
+        background-image: url("../img/Tokyo-DL.jpg");
+    }
+
+    .destinations .item .img-item.osaka {
+        background-image: url("../img/Osaka-DL.jpg");
+    }
+
+}
