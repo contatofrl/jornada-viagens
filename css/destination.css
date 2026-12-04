@@ -1,3 +1,26 @@
+.destinations {
+    width: 312px;
+    margin: 0 auto;
+}
+
+.destinations .section-title {
+    width: 312px;
+    margin: 0 auto 32px;
+}
+
+.destinations .destination-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.destinations .destination-item .item {
+    width: 312px;
+    display: flex;
+    flex-direction: column;
+}
+
 .destinations .item .img-item {
     width: 100%;
     height: 320px;
@@ -7,20 +30,38 @@
     margin-bottom: 24px;
 }
 
+.destinations .item .img-item header {
+    margin-bottom: 24px;
+}
+
+.destinations .item .img-item header p {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+}
+
+.destinations .item .img-item header h4 {
+    font-size: 40px;
+    font-weight: var(--title-weight);
+    margin: 8px 0 0;
+}
+
+.destinations .item p {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+    line-height: 32px;
+    margin-bottom: 24px;
+}
+
+.destinations .button {
+    width: 100%;
+}
+
 .destinations .item .img-item.tokyo {
     background-image: url("../img/Tokyo-mobile.jpg");
 }
 
 .destinations .item .img-item.osaka {
     background-image: url("../img/Osaka-mobile.jpg");
-}
-
-.destinations .item header {
-    display: block;
-    background-color: transparent;
-    position: static;
-    padding: 0;
-    margin-bottom: 24px;
 }
 
 @media screen and (min-width: 768px) {
@@ -35,19 +76,20 @@
     .destinations .item .img-item.osaka {
         background-image: url("../img/Osaka-tablet.jpg");
     }
+
+    .destinations .button {
+        width: 280px;
+    }
 }
 
 @media screen and (min-width: 1024px) {
+    .destinations {
+        width: 900px;
+    }
+
     .destinations .item .img-item {
+        width: 100%;
         height: 452px;
-    }
-
-    .destinations .item .img-item.tokyo {
-        background-image: url("../img/Tokyo-desktop.jpg");
-    }
-
-    .destinations .item .img-item.osaka {
-        background-image: url("../img/Osaka-desktop.jpg");
     }
 }
 
@@ -63,5 +105,4 @@
     .destinations .item .img-item.osaka {
         background-image: url("../img/Osaka-DL.jpg");
     }
-
 }

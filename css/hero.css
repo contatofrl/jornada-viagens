@@ -43,17 +43,7 @@
 
 @media screen and (min-width: 2560px) {
     .hero-img {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-        height: 1120px;
-        background: url(../img/hero-desktop-large.png) no-repeat center;
-=======
-=======
->>>>>>> Stashed changes
-        height: 980px;
-        background: url(../img/hero-desktop-large.png) no-repeat;
->>>>>>> Stashed changes
-        background-size: cover;
+        width: 100%;
     }
 
     .hero h2 {
