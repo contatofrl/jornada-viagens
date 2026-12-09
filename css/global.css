@@ -107,7 +107,7 @@ section.hero {
   }
 }
 
-@media screen and(min-width: 1024px) {
+@media screen and (min-width: 1024px) {
 
   section {
     width: 900px;
@@ -119,7 +119,7 @@ section.hero {
   }
 }
 
-@media screen and(min-width: 1440px) {
+@media screen and (min-width: 1440px) {
 
   section {
     width: 1200px;

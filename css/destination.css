@@ -1,5 +1,5 @@
 .destinations {
-    width: 312px;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -65,12 +65,24 @@
 }
 
 @media screen and (min-width: 768px) {
+    .destinations {
+        width: 648px;
+    }
+
+    .destinations .section-title {
+        width: 100%;
+    }
+
+    .destinations .destination-item .item {
+        width: 100%;
+    }
+
     .destinations .item .img-item {
         height: 452px;
     }
 
     .destinations .item .img-item.tokyo {
-        background-image: url("../img/Tokyo-tablet.jpg");
+        background-image: url("../img/Tokyo-tablet.jpg")
     }
 
     .destinations .item .img-item.osaka {
@@ -94,6 +106,10 @@
 }
 
 @media screen and (min-width: 1440px) {
+    .destinations {
+        width: 1150px;
+    }
+
     .destinations .item .img-item {
         height: 452px;
     }
