@@ -64,12 +64,13 @@
 
 @media screen and (min-width: 768px) {
     .offers-cards {
-        max-width: 1240px;
-        margin: 0 auto;
         flex-direction: row;
         flex-wrap: wrap;
-        justify-content: center;
-        gap: 32px;
+    }
+
+    .card {
+        /*50% da largura menos a metade do gap (24px / 2 = 12px)*/
+        width: calc(50% - 12px);
     }
 }
 
@@ -98,7 +99,7 @@
     }
 }
 
-@media screen and (min-width: 1920px) {
+@media screen and (min-width: 2520px) {
     .offers-cards {
         max-width: 9240px;
         margin: 0 auto;
@@ -120,5 +121,10 @@
 
     .offers-cards .card header span {
         font-size: 40px;
+    }
+
+    .card {
+        /** 25% da largura menos a proporção dos 3 gaps entre 4 itens ((24px *3) / 4 = 18px) */
+        width: calc(25% - 18px);
     }
 }
