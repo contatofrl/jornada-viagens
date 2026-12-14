@@ -19,6 +19,7 @@
     width: 312px;
     display: flex;
     flex-direction: column;
+    box-sizing: border-box;
 }
 
 .destinations .item .img-item {
@@ -28,6 +29,8 @@
     background-position: center;
     background-repeat: no-repeat;
     margin-bottom: 24px;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 .destinations .item .img-item header {
@@ -54,6 +57,7 @@
 
 .destinations .button {
     width: 100%;
+    margin-top: auto;
 }
 
 .destinations .item .img-item.tokyo {
@@ -65,6 +69,8 @@
 }
 
 @media screen and (min-width: 768px) {
+
+    /* Tamanho da imagem */
     .destinations {
         width: 648px;
     }
@@ -95,6 +101,8 @@
 }
 
 @media screen and (min-width: 1024px) {
+
+    /* Tamanho da imagem */
     .destinations {
         width: 900px;
     }
@@ -106,12 +114,57 @@
 }
 
 @media screen and (min-width: 1440px) {
+
+    /* Tamanho da imagem */
     .destinations {
-        width: 1150px;
+        width: 1200px;
+    }
+
+    .destinations .destination-item {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    .destinations .destination-item-item {
+        flex: 1 1 calc(50% -12px);
+        max-width: calc(50% - 12px);
+        width: auto;
     }
 
     .destinations .item .img-item {
         height: 452px;
+    }
+
+    .destinations .item .img-item.tokyo {
+        background-image: url("../img/Tokyo-DL.jpg");
+    }
+
+    .destinations .item .img-item.osaka {
+        background-image: url("../img/Osaka-DL.jpg");
+    }
+}
+
+@media screen and (min-width: 2560px) {
+    .destinations {
+        width: 1920px;
+        /* ou max-width: 1920px; */
+    }
+
+    .destinations .destination-item {
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 32px;
+    }
+
+    .destinations .destination-item .item {
+        flex: 1 1 0;
+        max-width: 940px;
+    }
+
+    .destinations .item .img-item {
+        height: 560px;
     }
 
     .destinations .item .img-item.tokyo {
