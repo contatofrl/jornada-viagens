@@ -1,8 +1,3 @@
-.destinations {
-    width: 100%;
-    margin: 0 auto;
-}
-
 .destinations .section-title {
     width: 312px;
     margin: 0 auto 32px;
@@ -153,13 +148,11 @@
     }
 
     .destinations .destination-item {
-        flex-wrap: nowrap;
         justify-content: center;
         gap: 32px;
     }
 
     .destinations .destination-item .item {
-        flex: 1 1 0;
         max-width: 940px;
     }
 
