@@ -1,0 +1,64 @@
+.payments .image-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    min-height: 468px;
+    margin-top: 24px;
+    width: 100%;
+}
+
+.payments .content-container {
+    display: flex;
+}
+
+.payments .image-gallery .image.first {
+    background: url(../img/mob-mont-1.png) center / contain no-repeat;
+    background-size: cover;
+}
+
+.payments .image-gallery .image.second {
+    background: url(../img/mob-mont-2.png) center top / cover no-repeat;
+    background-size: cover;
+}
+
+.payments .image-gallery .image.thirdy {
+    background: url(../img/mob-mont-3.png) center / cover no-repeat;
+    background-size: cover;
+}
+
+.payments .image-gallery .image.colspan-2 {
+    grid-column: span 2;
+}
+
+@media screen and (min-width: 768px) {
+
+    .payments .content-container .image-gallery .image.first {
+        background: url(../img/tab-mont-1.png) center / contain no-repeat;
+        background-size: cover;
+    }
+
+    .payments .content-container .image-gallery .image.second {
+        background: url(../img/tab-mont-2.png) center top / cover no-repeat;
+        background-size: cover;
+    }
+
+    .payments .content-container .image-gallery .image.thirdy {
+        background: url(../img/tab-mont-3.png) center / cover no-repeat;
+        background-size: cover;
+    }
+}
+
+@media screen and (min-width: 440px) {
+
+    .payments .content-container {
+        justify-content: space-between;
+    }
+
+    .payments .content-container .text-content {
+        width: 360px;
+    }
+
+    .payments .content-container .image-gallery {
+        width: 790px;
+    }
+}
