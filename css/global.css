@@ -73,6 +73,17 @@ section.hero {
   margin: 16px auto 32px;
 }
 
+.content-title {
+  font-size: 20px;
+  font-weight: var(--text-weight);
+}
+
+.content-text {
+  font-size: 20px;
+  font-weight: var(--text-weight);
+  line-height: 32px;
+}
+
 .button,
 .button2,
 .button3,
